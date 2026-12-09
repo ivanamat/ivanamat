@@ -12,15 +12,22 @@ Cloud-native platform architecture and AI-assisted software development with **S
 
 ## What I do
 
-- **DevSecOps:** security built into the delivery pipeline, from static analysis and dependency
-  checks to vulnerability management with SonarQube and DefectDojo.
-- **Cloud-native platforms:** architecture of Kubernetes and OpenShift platforms on AWS, Azure and GCP.
-- **CI/CD at scale:** GitHub Actions, GitLab CI and Jenkins.
-- **Infrastructure as Code:** Terraform and Ansible.
+- **DevSecOps:** security embedded across the whole software lifecycle: static and dynamic analysis,
+  dependency and container image scanning, secrets detection, infrastructure-as-code checks and
+  centralized vulnerability management, with quality and security gates that stop risky changes
+  before they reach production.
+- **Cloud-native platforms:** design and deployment of cloud infrastructure on AWS, Azure and GCP
+  (container orchestration, networking, identity and access, storage and managed services), built
+  for high availability and reproducible environments.
+- **CI/CD at scale:** design and operation of delivery pipelines for many teams and repositories,
+  including large-scale migrations between CI/CD platforms such as Jenkins, GitLab CI and GitHub
+  Actions.
+- **Infrastructure as Code and automation:** infrastructure and configuration defined as code,
+  versioned, reviewed and applied through pipelines.
 - **AI Engineering:** AI-assisted development driven by specifications. Every change starts as a
-  reviewed spec (OpenSpec) with requirements and scenarios, and only then becomes code.
+  reviewed spec with requirements and scenarios, and only then becomes code.
 
-## Toolbox
+## Some of the tools I work with
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
